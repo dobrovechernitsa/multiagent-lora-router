@@ -1,0 +1,28 @@
+# Environment and secrets
+.env
+*.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Training checkpoints and logs (keep only final adapter in adapters/)
+checkpoint-*/
+**/checkpoint-*/
+logs/
+runs/
+wandb/
+*.log
+
+# Hugging Face / OS caches
+.cache/
+.DS_Store
+Thumbs.db
