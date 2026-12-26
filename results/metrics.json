@@ -1,0 +1,30 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "lora_config": {
+    "r": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ]
+  },
+  "baseline_before": {
+    "accuracy": 0.525,
+    "macro_f1": 0.5885
+  },
+  "baseline_after": {
+    "accuracy": 0.825,
+    "macro_f1": 0.8019
+  },
+  "domain_before": {
+    "accuracy": 0.3125,
+    "macro_f1": 0.357
+  },
+  "domain_after": {
+    "accuracy": 0.9583,
+    "macro_f1": 0.9573
+  }
+}
